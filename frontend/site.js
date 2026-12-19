@@ -656,7 +656,7 @@
 
     /* ----- Saved practice: Express + MongoDB API ----- */
 
-    var API_BASE = String(window.PLAYFAIR_API_URL || "http://localhost:5000/api").replace(/\/+$/, "");
+    var API_BASE = String(window.PLAYFAIR_API_URL || "https://playfair-lab-api.onrender.com/api").replace(/\/+$/, "");
     var savedList = $("#saved-list");
     var deleteAllBtn = $("#delete-all-saved");
     var savedRows = [];
